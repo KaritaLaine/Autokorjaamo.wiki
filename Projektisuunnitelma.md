@@ -1,16 +1,16 @@
-# Projektin tausta ja tavoitteet
+## Projektin tausta ja tavoitteet
 
 
-# Projektin organisointuminen ja resursointi
+## Projektin organisointuminen ja resursointi
 
 
-# Projektiin liittyvät tehtäväkokonaisuudet ja niiden jakautuminen
+## Projektiin liittyvät tehtäväkokonaisuudet ja niiden jakautuminen
 
 
-# Projektin aikataulutus
+## Projektin aikataulutus
 
 
-# Projektin raportointi
+## Projektin raportointi
 
 
-# Projektiin liittyvä viestintä 
+## Projektiin liittyvä viestintä 
