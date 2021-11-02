@@ -3,6 +3,10 @@ Django ryhmäprojektin ja näytön valmistuminen.
 
 ## Projektin organisointuminen ja resursointi
 Tiimin jäsenet:
+* Karita
+* Tomas
+* Verneri
+* Samu
 
 ## Projektiin liittyvät tehtäväkokonaisuudet ja niiden jakautuminen
 GitHubin Projects sivulla on Backlog ja Sprint-suunnitelmat.
