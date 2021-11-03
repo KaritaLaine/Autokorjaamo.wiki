@@ -46,8 +46,7 @@ Block voidaan täyttää esim. etusivu.html-tiedostossa, jonne header ja footer 
 {% extends "base.html" %}
 {% block body %}
     <body>
-        <h1>Palaute</h1>
-        <p> Tästä pitäs jatkaa.. </p>
+        <h1>Etusivu</h1>
     </body>
 {% endblock %}
 ```
