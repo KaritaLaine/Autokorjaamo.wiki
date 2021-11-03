@@ -1,5 +1,5 @@
 ## Projektin tausta ja tavoitteet
-Django ryhmäprojektin ja näytön valmistuminen.
+Django ryhmäprojektin ja näytön valmistuminen. Autokorjaamon nettisivut.
 
 ## Projektin organisointuminen ja resursointi
 Tiimin jäsenet:
