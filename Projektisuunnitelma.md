@@ -9,13 +9,13 @@ Tiimin jäsenet:
 * Samu
 
 ## Projektiin liittyvät tehtäväkokonaisuudet ja niiden jakautuminen
-GitHubin Projects sivulla on Backlog ja Sprint-suunnitelmat.
+GitHubin projects-sivulla on backlog ja sprint suunnitelmat.
 
 ## Projektin aikataulutus
-Viikon Sprint kerralla Joulukuuhun asti.
+Viikon sprint kerralla joulukuuhun asti.
 
 ## Projektin raportointi
-Dokumentointi GitHubin wiki sivulla.
+Dokumentointi GitHubin wiki-sivulla.
 
 ## Projektiin liittyvä viestintä
 Viestintä tapahtuu pääosin Discordissa. Resurssit ja dokumentaatio löytyy GitHubista.
