@@ -5,3 +5,4 @@
 -Yläboksin tekstin väri #ffffff
 -Alaboksin väri #000000
 -alaboksin teksti Times new Roman
+-Yläboksin teksti Cherish
