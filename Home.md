@@ -63,7 +63,7 @@ Block voidaan täyttää esim. etusivu.html-tiedostossa, jonne header ja footer 
 ```
 
 # Django forms
-`forms.py` tiedoston luonti appiin, jonne lomakekoodin saa kirjoitettua.
+`Forms.py` tiedoston luonti appiin, jonne lomakekoodin saa kirjoitettua.
 
 ```python
 from django import forms
@@ -98,8 +98,9 @@ def asiakaspalaute(request):
         form = PalauteLomake
         if 'submitted' in request.GET:
             submitted = True
-    return render(request, 'palautelomake.html', {'form':form, 'submitted':submitted})  #Palauttaa lomakkeen ja totuusarvon muuttujan submitted tilasta
+    return render(request, 'palautelomake.html', {'form':form, 'submitted':submitted})  
 ```
+Return palauttaa lomakkeen ja totuusarvon muuttujan submitted tilasta.
 
 ### Django forms palautelomake.html sivulla
 
@@ -118,4 +119,4 @@ def asiakaspalaute(request):
         {% endif %}
 ```
 
-Djangon if lauseke tarkistaa onko arvo `True`, jos on niin se näyttää näkymän "Kiitos palautteesta!". Muussa tapauksessa se näyttää näkymän täytettävästä lomakkeesta.
+Djangon if lauseke tarkistaa onko arvo `True`. Jos on niin se näyttää näkymän "Kiitos palautteesta!". Muussa tapauksessa se näyttää näkymän täytettävästä lomakkeesta.
