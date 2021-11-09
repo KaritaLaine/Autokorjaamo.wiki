@@ -62,3 +62,60 @@ Block voidaan täyttää esim. etusivu.html-tiedostossa, jonne header ja footer 
 </head>   
 ```
 
+# Django forms
+`forms.py` tiedoston luonti appiin, jonne lomakekoodin saa kirjoitettua.
+
+```python
+from django import forms
+from django.forms import ModelForm
+from .models import Palaute
+
+
+class PalauteLomake(ModelForm):
+    class Meta:
+        model = Palaute
+        fields = ('nimi', 'palaute')
+
+        widgets = {
+            'nimi': forms.TextInput(attrs={'class':'form-control'}) #Muuttaa ulkomuotoa, ei pakollinen
+
+        }
+```
+
+`ModelForm` class käyttää `Palaute` nimistä class:ia `models.py` tiedostosta.
+
+Näkymäfunktiossa `asiakaspalaute` on muuttuja `submitted`, mikä seuraa onko palautetta annettu.
+
+```python
+def asiakaspalaute(request):
+    submitted = False
+    if request.method == 'POST':
+        form = PalauteLomake(request.POST)
+        if form.is_valid():
+            form.save()
+            return HttpResponseRedirect('/palautelomake?submitted=True')
+    else:
+        form = PalauteLomake
+        if 'submitted' in request.GET:
+            submitted = True
+    return render(request, 'palautelomake.html', {'form':form, 'submitted':submitted})  #Palauttaa lomakkeen ja totuusarvon muuttujan submitted tilasta
+```
+
+### Django forms palautelomake.html sivulla
+
+```html
+        {% if submitted %}
+            Kiitos palautteesta!
+        {% else %}
+
+        <form action="" method=POST>
+            {% csrf_token %}
+            {{ form.as_p }}
+
+            <input type="submit" value="Lähetä" class="btn btn-secondary">
+
+        </form>
+        {% endif %}
+```
+
+Djangon if lauseke tarkistaa on arvo `True`, jos on niin se näyttää näkymän "Kiitos palautteesta!". Muussa tapauksessa näyttää näkymän täytettävästä lomakkeesta.
