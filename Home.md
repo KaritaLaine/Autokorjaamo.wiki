@@ -82,7 +82,7 @@ class PalauteLomake(ModelForm):
         }
 ```
 
-`ModelForm` class käyttää `Palaute` nimistä class:ia `models.py` tiedostosta.
+`PalauteLomake(ModelForm)` class käyttää `Palaute` nimistä class:ia `models.py` tiedostosta.
 
 Näkymäfunktiossa `asiakaspalaute` on muuttuja `submitted`, mikä seuraa onko palautetta annettu.
 
