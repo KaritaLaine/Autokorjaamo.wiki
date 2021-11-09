@@ -71,7 +71,7 @@ Käytin [tätä](https://www.embedgooglemap.net/) sivua liittääkseni Google Ma
 ```
 
 # Django forms
-`Forms.py` tiedoston luonti appiin, jonne lomakekoodin saa kirjoitettua.
+`Forms.py` tiedoston luonti appiin, jonne lomakekoodin saa kirjoitettua ulkomuotoa varten.
 
 ```python
 from django import forms
