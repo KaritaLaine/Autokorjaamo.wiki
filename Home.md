@@ -51,6 +51,14 @@ Block voidaan täyttää esim. etusivu.html-tiedostossa, jonne header ja footer 
 {% endblock %}
 ```
 
+## Yhteystietosivu
+### Kartta
+Käytin [tätä](https://www.embedgooglemap.net/) sivua liittääkseni Google Maps -näkymän yhteystietosivuun. Asetin itse paikan ja sopivan koon elementille, jonka jälkeen sivu loi automaattisesti tarvittavan html- ja css-koodin.
+
+![Kartan luominen](https://i.imgur.com/IlxIQGu.png)
+
+
+
 # CSS
 ### Yhdistäminen
 `Load static` lataa staattisia tiedostoja, mitkä voivat olla esim. kuvia tai css-tiedostoja. Sen alapuolella linkkasin css-tiedoston html-tiedostoon `<link>`-tägin avulla.
