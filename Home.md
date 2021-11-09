@@ -118,4 +118,4 @@ def asiakaspalaute(request):
         {% endif %}
 ```
 
-Djangon if lauseke tarkistaa on arvo `True`, jos on niin se näyttää näkymän "Kiitos palautteesta!". Muussa tapauksessa näyttää näkymän täytettävästä lomakkeesta.
+Djangon if lauseke tarkistaa onko arvo `True`, jos on niin se näyttää näkymän "Kiitos palautteesta!". Muussa tapauksessa se näyttää näkymän täytettävästä lomakkeesta.
