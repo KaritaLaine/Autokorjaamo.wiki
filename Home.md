@@ -57,6 +57,62 @@ Käytin [tätä](https://www.embedgooglemap.net/) sivua liittääkseni Google Ma
 
 ![Kartan luominen](https://i.imgur.com/IlxIQGu.png)
 
+## Etusivu
+### Kuvakaruselli
+Käytin [tätä](https://www.w3schools.com/howto/howto_js_slideshow.asp) tutoriaalia kuvakarusellin pohjana. Tätä kautta pääsi myös käyttämään JavaScriptiä.
+
+![Kuvakaruselli](https://i.imgur.com/64zWwQ3.png)
+
+Alempana näkyy HTML-napit, joita painaessa suoritetaan `lisays`-komento.
+
+```HTML
+    <a class="prev" onclick="lisays(-1)">&#10094;</a>
+    <a class="next" onclick="lisays(1)">&#10095;</a>
+```
+
+Tällöin `kuvaIndeksi` lisääntyy tai vähentyy sen mukaan, onko painetun napin `lisays` -1 vai 1.
+
+```JavaScript  
+var kuvaIndeksi = 1;
+naytaNakymat(kuvaIndeksi);
+    
+function lisays(n) {
+        naytaNakymat(kuvaIndeksi = kuvaIndeksi + n);
+    }
+```
+
+Sen jälkeen muuttujaan `slides` tallenetaan jokainen class-elementti, jonka nimi on `mySlides`. 
+
+``` JavaScript
+function naytaNakymat(n) {
+        var slides = document.getElementsByClassName("mySlides");
+```
+
+`Slides`-muuttujan sisällä olevien elementtien, eli kuvien määrä saadaan numerona `.length`-komennon avulla. Jos `lisays` on suurempi, kuin kuvien määrä, palataan takaisin ensimmäiseen kuvaan.
+
+``` JavaScript
+if (n > slides.length) {
+            kuvaIndeksi = 1
+        }
+```
+
+Jos `lisays` on pienempi kuin yksi, näytetään viimeinen kuva.
+
+``` JavaScript
+if (n < 1) {
+            kuvaIndeksi = slides.length
+        }
+```
+
+`Style.display = "none"` piiloittaa muut kuvat, jotka eivät ole aktiivisia karusellissa. `Style.display = "block"` näyttää aktiivisen kuvan.
+
+``` JavaScript
+for (i = 0; i < slides.length; i++) {
+            slides[i].style.display = "none";
+        }
+            slides[kuvaIndeksi-1].style.display = "block";
+ }
+```
 
 
 # CSS
