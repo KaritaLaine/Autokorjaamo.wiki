@@ -1,5 +1,5 @@
 # Karitan dokumentaatio
-Olen tehnyt base.html:n, jossa on header ja footer. Sen lisäksi olen väsännyt Lahoselle logon, etusivun ja yhteystietosivun. Dokumentaatio siitä löytyy alapuolelta.
+Olen tehnyt base.html:n, jossa on header ja footer. Sen lisäksi olen väsännyt Lahoselle logon, etusivun ja yhteystietosivun.
 
 ## Pohjan luominen
 Aloitin projektin aktivoimalla venvin ja asentamalla djangon [näiden](https://github.com/Raision-seudun-koulutuskuntayhtyma/django-projekti/wiki/Toinen-harjoitteluprojekti#ohjeita) ohjeiden mukaisesti.
