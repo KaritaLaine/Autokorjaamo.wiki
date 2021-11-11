@@ -1,6 +1,7 @@
 # Karitan dokumentaatio
+Olen tehnyt base.html:n, eli headerin ja footerin. Sen lisäksi olen väsännyt Lahoselle logon, etusivun ja yhteystietosivun. Dokumentaatio siitä löytyy alapuolelta.
 
-### Pohjan luominen
+## Pohjan luominen
 Aloitimme projektin aktivoimalla venvin ja asentamalla djangon [näiden](https://github.com/Raision-seudun-koulutuskuntayhtyma/django-projekti/wiki/Toinen-harjoitteluprojekti#ohjeita) ohjeiden mukaisesti.
 
 ### Näkymät ja linkkaaminen
@@ -58,18 +59,18 @@ Block voidaan täyttää esim. etusivu.html-tiedostossa, jonne header ja footer 
 {% endblock %}
 ```
 
-## Yhteystietosivu
+# Yhteystietosivu
 ![Yhteystietosivu](https://i.imgur.com/f4dBYEl.png)
 
-### Kartta
+## Kartta
 Käytin [tätä](https://www.embedgooglemap.net/) sivua liittääkseni Google Maps -näkymän yhteystietosivuun. Asetin itse paikan ja sopivan koon elementille, jonka jälkeen sivu loi automaattisesti tarvittavan html- ja css-koodin.
 
 ![Kartan luominen](https://i.imgur.com/IlxIQGu.png)
 
-## Etusivu
+# Etusivu
 ![Etusivu](https://i.imgur.com/phSXKSn.png)
 
-### Kuvakaruselli
+## Kuvakaruselli
 Käytin [tätä](https://www.w3schools.com/howto/howto_js_slideshow.asp) tutoriaalia kuvakarusellin pohjana. Tätä kautta pääsi myös käyttämään JavaScriptiä.
 
 ![Kuvakaruselli](https://i.imgur.com/TyFinPO.png)
@@ -127,7 +128,7 @@ for (i = 0; i < slides.length; i++) {
 
 
 # CSS
-### Yhdistäminen
+## Yhdistäminen
 `Load static` lataa staattisia tiedostoja, mitkä voivat olla esim. kuvia tai css-tiedostoja. Sen alapuolella linkkasin css-tiedoston html-tiedostoon `<link>`-tägin avulla.
 
 ```html  
