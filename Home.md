@@ -1,4 +1,5 @@
-# Dokumentaatio
+# Karita dokumentaatio
+
 ### Pohjan luominen
 Aloitimme projektin aktivoimalla venvin ja asentamalla djangon [näiden](https://github.com/Raision-seudun-koulutuskuntayhtyma/django-projekti/wiki/Toinen-harjoitteluprojekti#ohjeita) ohjeiden mukaisesti.
 
@@ -125,5 +126,3 @@ for (i = 0; i < slides.length; i++) {
     <link rel="stylesheet" href="{% static 'base.css'%}"> 
 </head>   
 ```
-
-# Django forms
