@@ -22,6 +22,12 @@ urlpatterns = [
 ```
 
 # HTML
+
+## Base
+![Header](https://i.imgur.com/99lKu9H.png)
+
+![Footer](https://i.imgur.com/7qHRSEv.png)
+
 ### Header ja footer
 Tallensin perusrakenteen erilliseen base.html-tiedostoon. Headerin sisältä löydämme `titlen`, eli sivun nimen, mikä on tässä tapauksessa Lahonen.
 
@@ -53,16 +59,20 @@ Block voidaan täyttää esim. etusivu.html-tiedostossa, jonne header ja footer 
 ```
 
 ## Yhteystietosivu
+![Yhteystietosivu](https://i.imgur.com/f4dBYEl.png)
+
 ### Kartta
 Käytin [tätä](https://www.embedgooglemap.net/) sivua liittääkseni Google Maps -näkymän yhteystietosivuun. Asetin itse paikan ja sopivan koon elementille, jonka jälkeen sivu loi automaattisesti tarvittavan html- ja css-koodin.
 
 ![Kartan luominen](https://i.imgur.com/IlxIQGu.png)
 
 ## Etusivu
+![Etusivu](https://i.imgur.com/phSXKSn.png)
+
 ### Kuvakaruselli
 Käytin [tätä](https://www.w3schools.com/howto/howto_js_slideshow.asp) tutoriaalia kuvakarusellin pohjana. Tätä kautta pääsi myös käyttämään JavaScriptiä.
 
-![Kuvakaruselli](https://i.imgur.com/64zWwQ3.png)
+![Kuvakaruselli](https://i.imgur.com/TyFinPO.png)
 
 Alempana näkyy HTML-napit, joita painaessa suoritetaan `lisays`-komento.
 
