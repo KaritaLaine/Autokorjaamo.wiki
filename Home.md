@@ -1,8 +1,8 @@
 # Karitan dokumentaatio
-Olen tehnyt base.html:n, eli headerin ja footerin. Sen lisäksi olen väsännyt Lahoselle logon, etusivun ja yhteystietosivun. Dokumentaatio siitä löytyy alapuolelta.
+Olen tehnyt base.html:n, jossa on header ja footer. Sen lisäksi olen väsännyt Lahoselle logon, etusivun ja yhteystietosivun. Dokumentaatio siitä löytyy alapuolelta.
 
 ## Pohjan luominen
-Aloitimme projektin aktivoimalla venvin ja asentamalla djangon [näiden](https://github.com/Raision-seudun-koulutuskuntayhtyma/django-projekti/wiki/Toinen-harjoitteluprojekti#ohjeita) ohjeiden mukaisesti.
+Aloitin projektin aktivoimalla venvin ja asentamalla djangon [näiden](https://github.com/Raision-seudun-koulutuskuntayhtyma/django-projekti/wiki/Toinen-harjoitteluprojekti#ohjeita) ohjeiden mukaisesti.
 
 ### Näkymät ja linkkaaminen
 Loin näkymät käyttämällä funktion parametrina `request`-komentoa, jota django käyttää tilan välittämiseen. Palautusarvona on käytetty `renderiä`, joka palauttaa html-näkymän.
@@ -28,6 +28,8 @@ urlpatterns = [
 ![Header](https://i.imgur.com/99lKu9H.png)
 
 ![Footer](https://i.imgur.com/7qHRSEv.png)
+
+![Title](https://i.imgur.com/ghAjbeF.png)
 
 ### Header ja footer
 Tallensin perusrakenteen erilliseen base.html-tiedostoon. Headerin sisältä löydämme `titlen`, eli sivun nimen, mikä on tässä tapauksessa Lahonen.
