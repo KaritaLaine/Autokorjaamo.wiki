@@ -10,3 +10,21 @@ Salasana: `Q2werty`
 
 Tietokannan nimi:`autokorjaamo`
 
+## Editorissa tehtävät muutokset
+1. Asenna psycopg2-ajuri Django-projektin virtuaaliympäristöön. HUOM! Varmista, että virtuaaliympäristö on aktiivinen eli (venv) näkyy komentokehotteen rivillä.
+
+`pip install psycopg2`
+
+2. Poista tai nimeä uudelleen vanha sqlite3- tietokanta projektista ja suorita migraatiot uudestaan.
+
+`python manage.py migrate `
+
+3. Luo uusi superuser.
+
+`python manage.py createsuperuser`
+
+Käyttäjä: `autokorjaamo`
+
+Salasana: `salasana1`
+
+
