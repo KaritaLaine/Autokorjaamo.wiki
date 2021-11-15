@@ -128,6 +128,21 @@ for (i = 0; i < slides.length; i++) {
  }
 ```
 
+## Kuvakarusellin automisointi
+Saimme asiakasryhmältämme pyynnön, että kuvakaruselleista tehtäisiin automaattinen. Muutin siis aikaisempaa koodia hieman.
+
+Kuvaindeksi lisääntyy joka kuudes sekunti, jolloin näytettävä kuva vaihtuu. `SetTimeout` asettaa toimintoon tarvittavan ajastimen.
+
+``` JavaScript
+kuvaIndeksi++;
+            if (kuvaIndeksi > slides.length) {
+                kuvaIndeksi = 1;
+            }
+            slides[kuvaIndeksi - 1].style.display = "block";
+            setTimeout(naytaNakymat, 6000);
+                slides[kuvaIndeksi - 1].style.display = "block";
+        }
+``` 
 
 # CSS
 ## Yhdistäminen
