@@ -185,6 +185,7 @@ Wrapper on vähän niinkuin pussi, jonka sisälle kaikki elementit tulevat. Sen 
 ```
 
 # Mobiilioptimisointi
+## Pohjan luominen
 Aloitin mobiilioptimoinnin asetamalla css-tiedostoon säännön, jolloin ruudun koon ollessa alle 900px tietyt elementit muuttuvat.
 
 ```css
