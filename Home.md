@@ -156,7 +156,10 @@ kuvaIndeksi++;
 ```
 
 ## Flexboksit
-Flexboksit mahdollistavat helpon elementtien asettelun sivulla. 
+
+Flexboksit mahdollistavat helpon elementtien asettelun sivulla. Kuva on poimittu [css-tricks](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)-sivulta, josta luin myös ohjeita sen käyttöön.
+
+![flexboksit](https://i.imgur.com/KdEBiZf.png)
 
 Alla olevassa esimerkissä flexbox luodaan `display`-elementillä, jolla diville annetaan flex-ominaisuudet. `Flex-wrap: wrap` sallii elementtien siirtymisen toiselle riville, elleivät ne mahdu samaan riviin. `Justify-content: space-between` tasaa flexin sisällä olevat elementit niin, että niiden väliin jää mahdollisimman paljon tilaa. `Align-items: center` keskittää flexin sisällä olevat elementit.
 
@@ -227,7 +230,7 @@ if (menu.style.display === "block"){
 }
 ```
 
-# Verneri dokumentaatio
+# Vernerin dokumentaatio
 
 ## Models
 Tehdään models.py tiedostoon model lomakkeelle:
