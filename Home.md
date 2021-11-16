@@ -155,7 +155,47 @@ kuvaIndeksi++;
 </head>   
 ```
 
+## Flexboksit
+Flexboksit mahdollistavat helpon elementtien asettelun sivulla. 
+
+Alla olevassa esimerkissä flexbox luodaan `display`-elementillä, jolla diville annetaan flex-ominaisuudet. `Flex-wrap: wrap` sallii elementtien siirtymisen toiselle riville, elleivät ne mahdu samaan riviin. `Justify-content: space-between` tasaa flexin sisällä olevat elementit niin, että niiden väliin jää mahdollisimman paljon tilaa. `Align-items: center` keskittää flexin sisällä olevat elementit.
+
+```css 
+header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+```
+
+## Wrapper
+Wrapper on vähän niinkuin pussi, jonka sisälle kaikki elementit tulevat. Sen avulla on helppo optimoida esim. sivun kokoa.
+
+`Min-height: 100vh` asettaa wrapperin, eli sivun minipituudeksi 100vh, eli `view height`, joka on tässä tapauksessa sata prosenttia viewportin korkeudesta.
+
+```css 
+.wrapper {
+    width: 100%;
+    min-height: 100vh;
+}
+```
+
 # Mobiilioptimisointi
+Aloitin mobiilioptimoinnin asetamalla css-tiedostoon säännön, jolloin ruudun koon ollessa alle 900px tietyt elementit muuttuvat.
+
+```css
+@media only screen and (max-width: 900px)
+```
+
+`Viewport` mahdollistaa eri laitteille sopivan skaalauksen. Alla oleva esimerkkikuva on otettu [W3Schoolsista.](https://www.w3schools.com/css/css_rwd_viewport.asp)
+
+```html
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+```
+
+![viewport](https://i.imgur.com/Daswyd2.png)
+
 ## Header burgermenu
 Käytin tätä [ohjetta](https://www.w3schools.com/howto/howto_js_topnav_responsive.asp) pohjana. Burgermenu näkyy alempana avattuna.
 
