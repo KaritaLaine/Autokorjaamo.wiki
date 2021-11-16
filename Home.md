@@ -186,3 +186,114 @@ if (menu.style.display === "block"){
     menu.style.display = "block";
 }
 ```
+
+### Verneri dokumentaatio
+
+## Models
+Tehdään models.py tiedostoon model lomakkeelle:
+
+```python
+from django.db import models
+
+class Palaute(models.Model):
+    #Luo taulun ja kentät tietokantaan
+    nimi = models.CharField(max_length=50)
+    palaute = models.TextField(max_length=1000)
+    sposti = models.EmailField(max_length=150)
+
+    def __str__(self):
+        return self.palaute
+```
+
+## Views
+Tehdään modelille näkymä views.py tiedostoon:
+
+```python
+def asiakaspalaute(request):
+    submitted = False
+    if request.method == 'POST': 
+    #Jos lomaketta ollaan lähettämässä, siirrytään tähän lohkoon
+        form = PalauteLomake(request.POST)
+        if form.is_valid(): 
+            #Varmistaa, että lomake on täytetty oikein ennen sen tallentamista
+            form.save()
+            return HttpResponseRedirect('/palautelomake?submitted=True')
+    else: 
+        #Jos lomake ollaan lähetetty jo, siirrytään tähän lohkoon
+        form = PalauteLomake
+        if 'submitted' in request.GET:
+            submitted = True
+    #Palautetaan syötetyt tiedot sekä muuttujan `submitted` totuusarvo (True tai False)
+    return render(request, 'palautelomake.html', {'form':form, 'submitted':submitted})
+```
+`submitted` muuttujaa käytetään seuraamisessa, onko lomake täytetty vai ei.
+
+## Forms
+Luodaan forms.py tiedosto, johon tehdään itse lomake joka käyttää `Palaute` nimistä modelia.
+
+```python
+from django import forms
+from django.forms import ModelForm
+from .models import Palaute
+
+
+class PalauteLomake(forms.ModelForm):
+    class Meta:
+        model = Palaute
+        fields = ('nimi', 'sposti', 'palaute')
+        labels = {
+            'nimi': '',
+            'sposti': '',
+            'palaute': ''
+        }
+        widgets = {
+            'nimi': forms.TextInput(attrs={'placeholder': 'Nimi...', 'class': 'palaute_nimi'}),
+            'palaute': forms.Textarea(attrs={'placeholder': 'Anna palautetta...', 'class': 'palaute_textarea'}),
+            'sposti': forms.EmailInput(attrs={'placeholder': 'Sähköposti...', 'class': 'palaute_sposti'})
+        }
+```
+* `model = Palaute` Määritetään mitä modeliä käytetään lomakkeessa.
+* `fields` Annetaan lomakkeelle tieto halutuista kentistä, mitkä ovat `Palaute`-modelissa.
+* `labels` On `Dictionary`, johon tehdään avainparit kenttien nimistä ja millä nimellä ne halutaan näyttää. Tässä tapauksessa jokaisen kentän `label` on `''`, mikä näyttää tyhjää.
+* `widgets` On Django Forms muuttuja, jolla muotoillaan lomakkeen ulkonäköä. `attrs` on `Dictionary`, johon annetaan atribuutteja käyttäen `html` ja `css` kuten `'class': 'palaute_nimi'` (`palaute_nimi` on css tiedostosta).
+
+```css
+.palaute_nimi {
+  width: 15%;
+  height: 45px;
+  padding: 12px 5px;
+  border: 5px solid #ccc;
+  border-radius: 4px;
+  background-color: #24252a;
+  font-size: large;
+  font-family: "Montserrat", sans-serif;
+  color: white;
+}
+```
+
+## HTML Palautesivu
+
+```html
+   <div class="palaute_otsikko">
+       <h1>Palautelomake</h1>
+       </div>
+       <br/><br/><br/><br/>
+       {% if submitted %}
+           Kiitos palautteesta!
+       {% else %}
+
+       <form action="" method=POST>
+           {% csrf_token %}
+           {{ form.nimi }}
+           <br/><br/>
+           {{ form.sposti }}
+           <br/><br/>
+           {{ form.palaute }}
+           <br/><br/>
+           <input type="submit" value="Lähetä" class="palaute_painike">
+       </form>
+       {% endif %}
+```
+
+* `{% if submitted %} Tarkistaa onko `submitted` muuttujan arvo tosi, jos on niin sivu näyttää käyttäjälle `Kiitos palautteesta!`.
+* `{% form. %}` Hakee lomakkeen tietyn kentän ja näyttää sen palautesivulla.
