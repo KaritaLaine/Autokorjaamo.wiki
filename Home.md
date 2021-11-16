@@ -187,7 +187,7 @@ if (menu.style.display === "block"){
 }
 ```
 
-### Verneri dokumentaatio
+# Verneri dokumentaatio
 
 ## Models
 Tehdään models.py tiedostoon model lomakkeelle:
