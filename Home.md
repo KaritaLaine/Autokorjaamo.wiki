@@ -154,3 +154,35 @@ kuvaIndeksi++;
     <link rel="stylesheet" href="{% static 'base.css'%}"> 
 </head>   
 ```
+
+# Mobiilioptimisointi
+## Header burgermenu
+Käytin tätä [ohjetta](https://www.w3schools.com/howto/howto_js_topnav_responsive.asp) pohjana. Burgermenu näkyy alempana avattuna.
+
+![Burgeri](https://i.imgur.com/thH5jO2.jpg)
+
+Aluksi asetetaan burgermenu css:n sisällä siten, että vain klikattava ikoni on näkyvillä.
+
+```css 
+.mobile-nav-links #menu {
+  display: none;
+}
+```
+
+Sitten lisätään html-tiedostoon onclick-komento, jonka avulla menu toimii.
+
+```html 
+<p onclick="menu()">&#9776;</p>
+```
+
+Menun saa responsiiviseksi JavaScriptin avulla. If tarkistaa, onko menu auki vai ei. Jos se on auki, niin onclick sulkee menun. Jos se ei ole, menu avataan.
+
+```JavaScript
+var menu = document.getElementById("menu")
+
+if (menu.style.display === "block"){
+    menu.style.display = "none";
+} else {
+    menu.style.display = "block";
+}
+```
