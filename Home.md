@@ -172,7 +172,7 @@ header {
 ## Wrapper
 Wrapper on vähän niinkuin pussi, jonka sisälle kaikki elementit tulevat. Sen avulla on helppo optimoida esim. sivun kokoa.
 
-`Min-height: 100vh` asettaa wrapperin, eli sivun minipituudeksi 100vh, eli `view height`, joka on tässä tapauksessa sata prosenttia [viewportin](https://github.com/KaritaLaine/Autokorjaamo/wiki#mobiilioptimisointi) korkeudesta.
+`Min-height: 100vh` asettaa wrapperin, eli sivun minipituudeksi 100vh, eli `view height`, joka on tässä tapauksessa sata prosenttia [viewportin](https://github.com/KaritaLaine/Autokorjaamo/wiki#mobiilioptimisointi) korkeudesta. `Width: 100%` tekee wrapperista 100% ruudun levyisen.
 
 ```css 
 .wrapper {
