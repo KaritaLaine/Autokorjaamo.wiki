@@ -1,0 +1,15 @@
+## Ohjeet sivun navigointiin
+| Tarvittava tieto | Tiedon sijainti |
+| --- | --- |
+| Korjaamon sijainti, sekä yhteystiedot | Yhteystiedotsivu |
+| Hinnasto ja tarjoamamme palvelut | Palvelutsivu |
+| Ota yhteyttä sivuston kautta | Palautesivu |
+| Varaa aika sivuston kautta | Ajanvaraussivu |
+
+## Lomakkeen täyttö
+![Lomake](https://i.imgur.com/KPrjQLX.png)
+
+1. Syötä valkoisiin tekstikenttiin tarvittavat tiedot.
+2. Tarkista tietojesi muotoilu. Sähköpostin pitää olla kirjoitettu oikein @-merkkiä käyttäen ja päivämäärään tulee olla muodossa päivä/kuukausi/vuosi. (13.06.2022)
+3. Paina oranssia `Varaa aika`-nappia. 
+4. Lähetyksen onnistuessa ruudullesi tulee kiitosviesti. Mikäli lähetys ei onnistunut, palaa kohtaan 2.
