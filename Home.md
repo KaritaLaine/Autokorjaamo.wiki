@@ -1,5 +1,5 @@
 # Karitan dokumentaatio
-Olen tehnyt base.html:n, jossa on header ja footer. Sen lisäksi olen väsännyt Lahoselle logon, etusivun ja yhteystietosivun.
+Olen tehnyt base.html:n, jossa on header ja footer. Sen lisäksi olen väsännyt Lahoselle logon, etusivun ja yhteystietosivun. Hoidin myöhemmin myös mobiilioptimoinnin ja ajanvaraussivun pohjan, sekä ulkonäön.
 
 ## Pohjan luominen
 Aloitin projektin aktivoimalla venvin ja asentamalla djangon [näiden](https://github.com/Raision-seudun-koulutuskuntayhtyma/django-projekti/wiki/Toinen-harjoitteluprojekti#ohjeita) ohjeiden mukaisesti.
@@ -143,6 +143,12 @@ kuvaIndeksi++;
                 slides[kuvaIndeksi - 1].style.display = "block";
         }
 ``` 
+
+# Ajanvaraussivu
+Käytin pohjan luomiseen Vernerin kanssa samaa tapaa. Katsoin [ohjeita](https://github.com/KaritaLaine/Autokorjaamo/wiki#vernerin-dokumentaatio) hänen dokumennoinnistaan.
+
+![Ajanvaraussivu](https://i.imgur.com/ULTD3Wc.png)
+
 
 # CSS
 ## Yhdistäminen
