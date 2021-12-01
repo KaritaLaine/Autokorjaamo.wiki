@@ -145,7 +145,7 @@ kuvaIndeksi++;
 ``` 
 
 # Ajanvaraussivu
-Käytin pohjan luomiseen Vernerin kanssa samaa tapaa. Katsoin [ohjeita hänen dokummoinnistaan.](https://github.com/KaritaLaine/Autokorjaamo/wiki#vernerin-dokumentaatio)
+Käytin pohjan luomiseen Vernerin kanssa samaa tapaa. Katsoin ohjeita [hänen dokummoinnistaan.](https://github.com/KaritaLaine/Autokorjaamo/wiki#vernerin-dokumentaatio)
 
 ![Ajanvaraussivu](https://i.imgur.com/ULTD3Wc.png)
 
