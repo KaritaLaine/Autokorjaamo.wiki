@@ -145,7 +145,7 @@ kuvaIndeksi++;
 ``` 
 
 # Ajanvaraussivu
-Käytin pohjan luomiseen Vernerin kanssa samaa tapaa. Katsoin [ohjeita](https://github.com/KaritaLaine/Autokorjaamo/wiki#vernerin-dokumentaatio) hänen dokumennoinnistaan.
+Käytin pohjan luomiseen Vernerin kanssa samaa tapaa. Katsoin [ohjeita hänen dokummoinnistaan.](https://github.com/KaritaLaine/Autokorjaamo/wiki#vernerin-dokumentaatio)
 
 ![Ajanvaraussivu](https://i.imgur.com/ULTD3Wc.png)
 
@@ -207,7 +207,7 @@ Aloitin mobiilioptimoinnin asetamalla css-tiedostoon säännön, jolloin ruudun 
 ![viewport](https://i.imgur.com/Daswyd2.png)
 
 ## Header burgermenu
-Käytin tätä [ohjetta](https://www.w3schools.com/howto/howto_js_topnav_responsive.asp) pohjana. Burgermenu näkyy alempana avattuna.
+Käytin [tätä](https://www.w3schools.com/howto/howto_js_topnav_responsive.asp) ohjetta pohjana. Burgermenu näkyy alempana avattuna.
 
 ![Burgeri](https://i.imgur.com/thH5jO2.jpg)
 
